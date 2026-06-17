@@ -79,7 +79,7 @@ Struktur project sederhana:
 ```text
 project-aplikasi-penghasilan/
 │
-├── Perfect_ttkbootstrap.py
+├── main.py
 ├── README.md
 └── laporan_<bulan>.csv
 ```
