@@ -1,6 +1,6 @@
-# Aplikasi Penghasilan Bulanan
+# Aplikasi Manajemen Penghasilan Bulanan
 
-Aplikasi Penghasilan Bulanan adalah program desktop berbasis GUI yang digunakan untuk mencatat, mengelola, menghitung, mencari, mengurutkan, dan membuat laporan data penghasilan bulanan. Program ini dibuat menggunakan **Python**, **Tkinter**, dan **ttkbootstrap** agar tampilan aplikasi lebih modern dibandingkan Tkinter standar.
+Aplikasi Manajemen Penghasilan Bulanan adalah program desktop berbasis GUI yang digunakan untuk mencatat, mengelola, menghitung, mencari, mengurutkan, dan membuat laporan data penghasilan bulanan. Program ini dibuat menggunakan **Python**, **Tkinter**, dan **ttkbootstrap** agar tampilan aplikasi lebih modern dibandingkan Tkinter standar.
 
 Program ini cocok digunakan untuk simulasi manajemen data sederhana, khususnya data pendapatan, biaya, dan laba dari beberapa sumber penghasilan.
 
