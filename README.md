@@ -88,7 +88,7 @@ Keterangan:
 
 | File | Fungsi |
 |---|---|
-| `Perfect_ttkbootstrap.py` | File utama program aplikasi GUI. |
+| `main.py` | File utama program aplikasi GUI. |
 | `README.md` | Dokumentasi pengenalan program. |
 | `laporan_<bulan>.csv` | File laporan hasil export dari aplikasi. File ini muncul setelah pengguna membuat laporan. |
 
