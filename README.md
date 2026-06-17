@@ -184,26 +184,17 @@ Library berikut sudah tersedia secara default di Python, sehingga tidak perlu di
 
 ## Cara Menjalankan Program
 
-### 1. Buka Terminal di Folder Project
-Masuk ke folder tempat file program disimpan.
-
-Contoh:
-
-```bash
-cd path/ke/folder/project
-```
-
-### 2. Jalankan File Python
+### 1. Jalankan File Python
 Gunakan perintah:
 
 ```bash
-python Perfect_ttkbootstrap.py
+python main.py
 ```
 
 atau:
 
 ```bash
-py Perfect_ttkbootstrap.py
+py main.py
 ```
 
 Jika berhasil, akan muncul window aplikasi dengan judul:
