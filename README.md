@@ -99,7 +99,7 @@ Keterangan:
 Secara umum, program terdiri dari beberapa bagian utama:
 
 ```text
-Perfect_ttkbootstrap.py
+main.py
 │
 ├── Import library
 │   ├── csv
