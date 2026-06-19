@@ -7,7 +7,9 @@ import ttkbootstrap as ttk
 from ttkbootstrap.constants import *
 
 
+# =========================
 # TIPE BENTUKAN DATA
+# =========================
 class Penghasilan:
     def __init__(self, nama, kategori, pendapatan, biaya):
         self.nama = nama
@@ -19,7 +21,9 @@ class Penghasilan:
         return self.pendapatan - self.biaya
 
 
+# =========================
 # APLIKASI GUI
+# =========================
 class AplikasiPenghasilan(ttk.Window):
     def __init__(self):
         super().__init__(title="Aplikasi Penghasilan Bulanan", themename="superhero")
@@ -247,11 +251,12 @@ class AplikasiPenghasilan(ttk.Window):
     def format_rupiah(self, nilai):
         return f"Rp{nilai:,.0f}".replace(",", ".")
 
-    def get_index_terpilih(self):
+    def get_index_terpilih(self, tampilkan_warning=True):
         selected_item = self.tabel.selection()
 
         if not selected_item:
-            messagebox.showwarning("Data Belum Dipilih", "Pilih satu data dari tabel terlebih dahulu.")
+            if tampilkan_warning:
+                messagebox.showwarning("Data Belum Dipilih", "Pilih satu data dari tabel terlebih dahulu.")
             return None
 
         nilai_item = self.tabel.item(selected_item[0], "values")
@@ -422,7 +427,9 @@ class AplikasiPenghasilan(ttk.Window):
         messagebox.showinfo("Berhasil", "Data berhasil diurutkan berdasarkan laba terbesar.")
 
     def pilih_data(self, event=None):
-        idx = self.get_index_terpilih()
+        # Event TreeviewSelect juga terpanggil saat tabel di-refresh/selection dihapus.
+        # Pada kondisi itu tidak perlu menampilkan messagebox warning.
+        idx = self.get_index_terpilih(tampilkan_warning=False)
 
         if idx is None:
             return
